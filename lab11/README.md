@@ -194,3 +194,20 @@ B1-ийн дараа 13 boundary mutant болон
 - [PIT B1 гаралт](results/pit-B1.txt)
 - [JUnit B1 гаралт](results/mvn-test-B1.txt)
 
+
+### B2 — JaCoCo эцсийн үр дүн
+
+| Үзүүлэлт | Хамрагдсан | Хувь |
+|---|---:|---:|
+| Instruction | 152/152 | 100% |
+| Branch | 41/41 | 100% |
+| Line | 25/25 | 100% |
+| Complexity | 26/26 | 100% |
+| Method | 4/4 | 100% |
+
+Нийт 13 тест амжилттай ажилласан.
+Failures: 0, Errors: 0, Skipped: 0.
+
+Үндсэн код Starter хувилбараас
+өөрчлөгдөөгүй болохыг git diff
+командаар баталгаажуулсан.
