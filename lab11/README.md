@@ -14,7 +14,7 @@
 openjdk version "21.0.13" 2026-10-20
 OpenJDK Runtime Environment (build 21.0.13+9-1-deb13u2-Debian)
 OpenJDK 64-Bit Server VM (build 21.0.13+9-1-deb13u2-Debian, mixed mode, sharing)
-[1mApache Maven 3.9.9[m
+[1mApache Maven 3.9.9]
 Maven home: /usr/share/maven
 Java version: 21.0.13, vendor: Debian, runtime: /usr/lib/jvm/java-21-openjdk-amd64
 Default locale: en_US, platform encoding: UTF-8
