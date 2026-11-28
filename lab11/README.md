@@ -156,3 +156,41 @@ B1 хэсэгт assertion-уудыг яг утгын шалгалт
 нөхцөлийн тестүүдийг нэмнэ. Ангиллыг дараагийн
 PIT хэмжилтүүдээр баталгаажуулна.
 
+
+## 3. Хэсэг B — Тестүүдийг хүчтэй болгох
+
+### B1 — Assertion сайжруулах
+
+Одоо байгаа 6 тестийн оролтыг өөрчлөхгүйгээр
+assertNotNull болон assertTrue шалгалтуудыг
+яг утгын assertEquals шалгалтаар сольсон.
+
+Нийт 13 assertEquals шалгалттай болгож,
+6 assertThrows шалгалтыг хэвээр хадгалсан.
+
+| Үзүүлэлт | Starter | B1 |
+|---|---:|---:|
+| Line Coverage | 100% | 100% |
+| Нийт мутант | 63 | 63 |
+| Killed | 17 | 45 |
+| Survived | 46 | 18 |
+| Mutation Coverage | 27% | 71% |
+| Test Strength | 27% | 71% |
+
+PIT гаралт:
+
+> Generated 63 mutations Killed 45 (71%)
+
+Assertion-уудыг сайжруулснаар 28 нэмэлт
+мутантыг устгаж, mutation coverage 44 нэгж
+хувиар өссөн. Line coverage өөрчлөгдөөгүй
+боловч тестийн алдаа илрүүлэх чадвар нэмэгдсэн.
+
+B1-ийн дараа 13 boundary mutant болон
+5 removed conditional mutant амьд үлдсэн.
+
+Нотолгоо:
+
+- [PIT B1 гаралт](results/pit-B1.txt)
+- [JUnit B1 гаралт](results/mvn-test-B1.txt)
+
