@@ -248,3 +248,107 @@ hasCoin талбарыг assert хийгээгүй учраас I3 инвари�
 бүх тест амжилттай байсан ч машины дотоод төлөвийн
 зөрчил үлдэж болохыг checker харуулсан.
 
+
+## Хэсэг D — Регресс тест ба алдаа засвар
+
+### D1 — Регресс тест (RED)
+
+Model Checker-ийн илрүүлсэн хамгийн богино сөрөг
+жишээнд үндэслэн regressionLastGumballClearsCoin
+нэртэй тусдаа JUnit тест нэмсэн.
+
+Эхний бохины тоо: 1.
+
+Үйлдлийн дараалал:
+
+1. insertCoin()
+2. turnCrank()
+
+Тест нь машины төлөв SOLD_OUT, бохины үлдэгдэл 0,
+гаргасан бохины тоо 1, hasCoin false байхыг шалгана.
+
+Ажиллуулсан команд:
+
+```bash
+mvn test -Dtest=GumballMachineTest 2>&1 | tee results/mvn-test-regression-red.txt
+```
+
+Бодит үр дүн:
+
+```text
+Last gumball must clear the coin ==> expected: <false> but was: <true>
+Tests run: 17, Failures: 1, Errors: 0, Skipped: 0
+BUILD FAILURE
+```
+
+| Үзүүлэлт | Үр дүн |
+|---|---:|
+| Нийт тест | 17 |
+| Амжилттай | 16 |
+| Failures | 1 |
+| Errors | 0 |
+| Skipped | 0 |
+
+Бүтэн гаралт:
+[mvn-test-regression-red.txt](results/mvn-test-regression-red.txt)
+
+Регресс тест нь Model Checker-ийн илрүүлсэн I3
+инвариантын зөрчлийг хамгийн богино үйлдлийн
+дарааллаар дахин илрүүлсэн.
+
+Энэ шатанд үндсэн кодыг өөрчлөөгүй бөгөөд алдаа
+засахаас өмнөх RED төлөвийг тусдаа commit-оор
+хадгалсан.
+
+
+## Хэсэг D — Регресс тест ба алдаа засвар
+
+### D1 — Регресс тест (RED)
+
+Model Checker-ийн илрүүлсэн хамгийн богино сөрөг
+жишээнд үндэслэн regressionLastGumballClearsCoin
+нэртэй тусдаа JUnit тест нэмсэн.
+
+Эхний бохины тоо: 1.
+
+Үйлдлийн дараалал:
+
+1. insertCoin()
+2. turnCrank()
+
+Тест нь машины төлөв SOLD_OUT, бохины үлдэгдэл 0,
+гаргасан бохины тоо 1, hasCoin false байхыг шалгана.
+
+Ажиллуулсан команд:
+
+```bash
+mvn test -Dtest=GumballMachineTest 2>&1 | tee results/mvn-test-regression-red.txt
+```
+
+Бодит үр дүн:
+
+```text
+Last gumball must clear the coin ==> expected: <false> but was: <true>
+Tests run: 17, Failures: 1, Errors: 0, Skipped: 0
+BUILD FAILURE
+```
+
+| Үзүүлэлт | Үр дүн |
+|---|---:|
+| Нийт тест | 17 |
+| Амжилттай | 16 |
+| Failures | 1 |
+| Errors | 0 |
+| Skipped | 0 |
+
+Бүтэн гаралт:
+[mvn-test-regression-red.txt](results/mvn-test-regression-red.txt)
+
+Регресс тест нь Model Checker-ийн илрүүлсэн I3
+инвариантын зөрчлийг хамгийн богино үйлдлийн
+дарааллаар дахин илрүүлсэн.
+
+Энэ шатанд үндсэн кодыг өөрчлөөгүй бөгөөд алдаа
+засахаас өмнөх RED төлөвийг тусдаа commit-оор
+хадгалсан.
+
