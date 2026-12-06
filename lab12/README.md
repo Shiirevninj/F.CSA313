@@ -79,3 +79,70 @@ refill(n <= 0) үйлдэл нь дурын төлөвт false буцааж,
 - I2: (state == SOLD_OUT) == (gumballs == 0)
 - I3: hasCoin == (state == READY)
 
+
+## Хэсэг B — Шилжилтийн 100% хамралттай тест
+
+### Шилжилтийн хүснэгт
+
+| № | Эх төлөв | Event | Guard | Очих төлөв | Тестийн нэр |
+|---|---|---|---|---|---|
+| 1 | Эхлэл | Constructor | n > 0 | IDLE | initialToIdle |
+| 2 | Эхлэл | Constructor | n == 0 | SOLD_OUT | initialToSoldOut |
+| 3 | IDLE | insertCoin | — | READY | idleInsertCoinToReady |
+| 4 | IDLE | ejectCoin | — | IDLE | idleEjectCoinIgnored |
+| 5 | IDLE | turnCrank | — | IDLE | idleTurnCrankIgnored |
+| 6 | IDLE | refill | n > 0 | IDLE | idleRefillStaysIdle |
+| 7 | READY | insertCoin | — | READY | readyInsertCoinIgnored |
+| 8 | READY | ejectCoin | — | IDLE | readyEjectCoinToIdle |
+| 9 | READY | turnCrank | gumballs > 1 | IDLE | readyTurnCrankToIdle |
+| 10 | READY | turnCrank | gumballs == 1 | SOLD_OUT | readyTurnCrankToSoldOut |
+| 11 | READY | refill | n > 0 | READY | readyRefillStaysReady |
+| 12 | SOLD_OUT | insertCoin | — | SOLD_OUT | soldOutInsertCoinIgnored |
+| 13 | SOLD_OUT | ejectCoin | — | SOLD_OUT | soldOutEjectCoinIgnored |
+| 14 | SOLD_OUT | turnCrank | — | SOLD_OUT | soldOutTurnCrankIgnored |
+| 15 | SOLD_OUT | refill | n > 0 | IDLE | soldOutRefillToIdle |
+| 16 | Дурын төлөв | refill | n <= 0 | Өөрчлөлтгүй | invalidRefillIgnored |
+
+### Хамралтын үр дүн
+
+| Үзүүлэлт | Үр дүн |
+|---|---:|
+| Үндсэн шилжилт | 13/13 |
+| Эхлэлийн шилжилт | 2/2 |
+| Нэмэлт буруу оролтын тест | 1 |
+| Шилжилтийн хамралт | 100% |
+| Нийт тест | 16 |
+| Амжилттай | 16 |
+| Failures | 0 |
+| Errors | 0 |
+| Skipped | 0 |
+
+### Maven тестийн гаралт
+
+Ажиллуулсан команд:
+
+```bash
+mvn clean test 2>&1 | tee results/mvn-test-B.txt
+```
+
+Бодит үр дүн:
+
+```text
+[INFO] Tests run: 16, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS
+```
+
+Бүтэн гаралт: [mvn-test-B.txt](results/mvn-test-B.txt)
+
+### Юуг баталсан, юуг баталж чадаагүй вэ?
+
+Бүх 13 үндсэн шилжилт болон эхлэлийн хоёр шилжилтийг
+тусдаа тестээр шалгаж, сонгосон оролтуудад очих төлөв,
+буцаах утга, бохины үлдэгдэл, гаргасан бохины тоо
+спецификацитай тохирч байгааг баталгаажуулсан.
+Гэвч шилжилтийн 100% хамралт нь бүх боломжит үйлдлийн
+дараалал зөв ажиллах болон бүх инвариант үргэлж
+биелэхийг батлахгүй.
+Тухайлбал, hasCoin талбарыг энэ хэсгийн assert-уудаар
+шалгаагүй тул I3 инвариантын зөрчил илрэхгүй үлдэх боломжтой.
+
