@@ -1,0 +1,75 @@
+...................................................................FFF.. [ 86%]
+.......xxxx                                                              [100%]
+=================================== FAILURES ===================================
+_________________ test_total_score_above_max_raises[lab-40.01] _________________
+
+field = 'lab', value = 40.01
+
+    @pytest.mark.parametrize(
+        "field, value",
+        [
+            ("att", 10.01),
+            ("lab", 40.01),   # спецификацийн дагуу ValueError (одоогийн код 50 хүртэл зөвшөөрнө)
+            ("lab", 41),
+            ("lab", 50),
+            ("quiz1", 10.01),
+            ("quiz2", 10.01),
+            ("exam", 30.01),
+        ],
+    )
+    def test_total_score_above_max_raises(field, value):
+>       with pytest.raises(ValueError, match=FIELD_MSG[field]):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ValueError'>
+
+tests_ai2/test_calc.py:193: Failed
+__________________ test_total_score_above_max_raises[lab-41] ___________________
+
+field = 'lab', value = 41
+
+    @pytest.mark.parametrize(
+        "field, value",
+        [
+            ("att", 10.01),
+            ("lab", 40.01),   # спецификацийн дагуу ValueError (одоогийн код 50 хүртэл зөвшөөрнө)
+            ("lab", 41),
+            ("lab", 50),
+            ("quiz1", 10.01),
+            ("quiz2", 10.01),
+            ("exam", 30.01),
+        ],
+    )
+    def test_total_score_above_max_raises(field, value):
+>       with pytest.raises(ValueError, match=FIELD_MSG[field]):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ValueError'>
+
+tests_ai2/test_calc.py:193: Failed
+__________________ test_total_score_above_max_raises[lab-50] ___________________
+
+field = 'lab', value = 50
+
+    @pytest.mark.parametrize(
+        "field, value",
+        [
+            ("att", 10.01),
+            ("lab", 40.01),   # спецификацийн дагуу ValueError (одоогийн код 50 хүртэл зөвшөөрнө)
+            ("lab", 41),
+            ("lab", 50),
+            ("quiz1", 10.01),
+            ("quiz2", 10.01),
+            ("exam", 30.01),
+        ],
+    )
+    def test_total_score_above_max_raises(field, value):
+>       with pytest.raises(ValueError, match=FIELD_MSG[field]):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ValueError'>
+
+tests_ai2/test_calc.py:193: Failed
+=========================== short test summary info ============================
+XFAIL tests_ai2/test_calc.py::test_nan_input_rejected[letter_grade] - NaN хүрээний шалгалтад баригдахгүй
+XFAIL tests_ai2/test_calc.py::test_nan_input_rejected[scholarship_gpa] - NaN хүрээний шалгалтад баригдахгүй
+XFAIL tests_ai2/test_calc.py::test_nan_input_rejected[scholarship_credits] - NaN хүрээний шалгалтад баригдахгүй
+XFAIL tests_ai2/test_calc.py::test_nan_input_rejected[total_score_att] - NaN хүрээний шалгалтад баригдахгүй
+3 failed, 76 passed, 4 xfailed in 0.44s

@@ -1,0 +1,37 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.5, pytest-8.4.2, pluggy-1.7.0
+rootdir: /home/shiirevninj/Otgonbayr bagsh/F.CSA313/lab13
+plugins: hypothesis-6.170.35, cov-7.1.0, platformdirs-4.14.10
+collected 33 items
+
+tests_ai1/test_calc.py ...............................F.                 [100%]
+
+=================================== FAILURES ===================================
+______________________ test_total_score_invalid[values3] _______________________
+
+values = (5, 41, 5, 5, 15)
+
+    @pytest.mark.parametrize("values", [
+        (-1, 20, 5, 5, 15),
+        (11, 20, 5, 5, 15),
+        (5, -1, 5, 5, 15),
+        (5, 41, 5, 5, 15),
+        (5, 20, 11, 5, 15),
+    ])
+    def test_total_score_invalid(values):
+>       with pytest.raises(ValueError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ValueError'>
+
+tests_ai1/test_calc.py:86: Failed
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.13.5-final-0 ________________
+
+Name      Stmts   Miss Branch BrPart  Cover   Missing
+-----------------------------------------------------
+calc.py      39      1     30      1    97%   67
+-----------------------------------------------------
+TOTAL        39      1     30      1    97%
+=========================== short test summary info ============================
+FAILED tests_ai1/test_calc.py::test_total_score_invalid[values3] - Failed: DI...
+========================= 1 failed, 32 passed in 0.39s =========================
