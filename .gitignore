@@ -14,7 +14,16 @@ node_modules/
 .DS_Store
 pict/
 build/
-
+venv/
+__pycache__/
+*.pyc
+.hypothesis/
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mutmut-cache
+mutants/
 target/
 .idea/
 .DS_Store
