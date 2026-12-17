@@ -317,8 +317,8 @@ locator-ийн туршилтад ашигласан.
 | ID locator V1 | PASSED | 4.5s | results/pw-v1.txt |
 | ID locator V2 | FAILED | 10s timeout | results/pw-v2-broken.txt |
 | AI Self-healing V2 | PASSED | 1.7s | results/pw-v2-healed.txt |
-| Semantic locator V1 | PASSED | 1.7s | results/pw-v1-semantic.txt |
-| Semantic locator V2 | PASSED | 1.5s | results/pw-v2-semantic.txt |
+| Semantic locator V1 | PASSED | 1.7s | results/pw-semantic-v1.txt |
+| Semantic locator V2 | PASSED | 1.5s | results/pw-semantic-v2.txt |
 
 Нийт 5 туршилтаас 4 нь амжилттай ажилласан.
 Нэг тест нь locator эвдэрснийг баталгаажуулах
