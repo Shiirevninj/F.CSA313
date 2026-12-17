@@ -16,3 +16,15 @@ test(`id локатор — ${DEMO}`, async ({ page }) => {
 
 // TODO Ажил 3: AI-ийн санал болгосон (self-healing) локатортой тест
 // TODO Ажил 3: getByRole('button', { name: 'Нэвтрэх' }) семантик локатортой тест
+
+// Ажил 3: Claude AI-ийн санал болгосон нөөц CSS locator
+test(`AI self-healing локатор — ${DEMO}`, async ({ page }) => {
+  await page.goto(pageUrl(DEMO));
+  await page.locator('form.auth-form button[type="submit"]').click();
+});
+
+// Ажил 3: Claude AI-ийн үндсэн санал — Semantic locator
+test(`semantic локатор — ${DEMO}`, async ({ page }) => {
+  await page.goto(pageUrl(DEMO));
+  await page.getByRole('button', { name: 'Нэвтрэх' }).click();
+});
