@@ -1,7 +1,7 @@
 # Ажил 3 — AI Self-healing locator
 
 - AI туслах: Claude (Anthropic)
-- Загвар: ашигласан загварын нэр
+- Загвар: sonner 5.5
 - Огноо: 2026-12-17
 
 ## Prompt
