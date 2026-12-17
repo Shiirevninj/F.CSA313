@@ -1,0 +1,83 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.5, pytest-9.2.0, pluggy-1.7.0 -- /home/shiirevninj/Otgonbayr bagsh/F.CSA313/lab14/venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/shiirevninj/Otgonbayr bagsh/F.CSA313/lab14
+configfile: pyproject.toml
+collecting ... collected 58 items
+
+tests_ai_code_only/test_validators.py::TestIsValidEmailPositive::test_returns_true_for_valid_looking_emails[user@example.com] PASSED [  1%]
+tests_ai_code_only/test_validators.py::TestIsValidEmailPositive::test_returns_true_for_valid_looking_emails[first.last@company.mn] PASSED [  3%]
+tests_ai_code_only/test_validators.py::TestIsValidEmailPositive::test_returns_true_for_valid_looking_emails[user+tag@gmail.com] PASSED [  5%]
+tests_ai_code_only/test_validators.py::TestIsValidEmailPositive::test_returns_true_for_valid_looking_emails[user@mail.test.com] PASSED [  6%]
+tests_ai_code_only/test_validators.py::TestIsValidEmailPositive::test_returns_true_for_valid_looking_emails[user@test.com.mn] PASSED [  8%]
+tests_ai_code_only/test_validators.py::TestIsValidEmailPositive::test_returns_true_for_valid_looking_emails[user@test.org] PASSED [ 10%]
+tests_ai_code_only/test_validators.py::TestIsValidEmailNegative::test_returns_false_when_at_sign_missing[] PASSED [ 12%]
+tests_ai_code_only/test_validators.py::TestIsValidEmailNegative::test_returns_false_when_at_sign_missing[userexample.com] PASSED [ 13%]
+tests_ai_code_only/test_validators.py::TestIsValidEmailNegative::test_returns_false_when_at_sign_missing[plainaddress] PASSED [ 15%]
+tests_ai_code_only/test_validators.py::TestIsValidEmailNegative::test_returns_false_when_at_sign_missing[user.example.com] PASSED [ 17%]
+tests_ai_code_only/test_validators.py::TestIsValidEmailNegative::test_returns_false_for_test_com_domain[user@test.com] PASSED [ 18%]
+tests_ai_code_only/test_validators.py::TestIsValidEmailNegative::test_returns_false_for_test_com_domain[john.doe@test.com] PASSED [ 20%]
+tests_ai_code_only/test_validators.py::TestIsValidEmailNegative::test_returns_false_for_test_com_domain[@test.com] PASSED [ 22%]
+tests_ai_code_only/test_validators.py::TestIsValidEmailNegative::test_raises_type_error_for_non_string_input[None] PASSED [ 24%]
+tests_ai_code_only/test_validators.py::TestIsValidEmailNegative::test_raises_type_error_for_non_string_input[123] PASSED [ 25%]
+tests_ai_code_only/test_validators.py::TestIsValidEmailNegative::test_raises_type_error_for_non_string_input[4.5] PASSED [ 27%]
+tests_ai_code_only/test_validators.py::TestIsValidEmailNegative::test_raises_type_error_for_non_string_input[bad_input3] FAILED [ 29%]
+tests_ai_code_only/test_validators.py::TestIsValidEmailBoundary::test_single_at_sign_is_accepted PASSED [ 31%]
+tests_ai_code_only/test_validators.py::TestIsValidEmailBoundary::test_minimal_address_without_tld_is_accepted PASSED [ 32%]
+tests_ai_code_only/test_validators.py::TestIsValidEmailBoundary::test_multiple_at_signs_are_accepted PASSED [ 34%]
+tests_ai_code_only/test_validators.py::TestIsValidEmailBoundary::test_whitespace_only_is_rejected_due_to_missing_at PASSED [ 36%]
+tests_ai_code_only/test_validators.py::TestIsValidEmailBoundary::test_test_com_check_is_case_sensitive PASSED [ 37%]
+tests_ai_code_only/test_validators.py::TestIsValidEmailBoundary::test_trailing_whitespace_bypasses_test_com_check PASSED [ 39%]
+tests_ai_code_only/test_validators.py::TestIsValidEmailBoundary::test_test_com_check_requires_at_directly_before_domain PASSED [ 41%]
+tests_ai_code_only/test_validators.py::TestPasswordStrengthPositive::test_strong_when_long_enough_with_digit_and_alpha[abcd1234] PASSED [ 43%]
+tests_ai_code_only/test_validators.py::TestPasswordStrengthPositive::test_strong_when_long_enough_with_digit_and_alpha[Password1] PASSED [ 44%]
+tests_ai_code_only/test_validators.py::TestPasswordStrengthPositive::test_strong_when_long_enough_with_digit_and_alpha[abc123!@#] PASSED [ 46%]
+tests_ai_code_only/test_validators.py::TestPasswordStrengthPositive::test_strong_when_long_enough_with_digit_and_alpha[Qwerty123456] PASSED [ 48%]
+tests_ai_code_only/test_validators.py::TestPasswordStrengthPositive::test_strong_when_long_enough_with_digit_and_alpha[a1!!!!!!] PASSED [ 50%]
+tests_ai_code_only/test_validators.py::TestPasswordStrengthPositive::test_medium_when_long_enough_but_missing_digit_or_alpha[abcdefgh] PASSED [ 51%]
+tests_ai_code_only/test_validators.py::TestPasswordStrengthPositive::test_medium_when_long_enough_but_missing_digit_or_alpha[ABCDEFGHIJ] PASSED [ 53%]
+tests_ai_code_only/test_validators.py::TestPasswordStrengthPositive::test_medium_when_long_enough_but_missing_digit_or_alpha[12345678] PASSED [ 55%]
+tests_ai_code_only/test_validators.py::TestPasswordStrengthPositive::test_medium_when_long_enough_but_missing_digit_or_alpha[!@#$%^&*] PASSED [ 56%]
+tests_ai_code_only/test_validators.py::TestPasswordStrengthPositive::test_medium_when_long_enough_but_missing_digit_or_alpha[1234567!] PASSED [ 58%]
+tests_ai_code_only/test_validators.py::TestPasswordStrengthPositive::test_medium_when_long_enough_but_missing_digit_or_alpha[abcdefg!] PASSED [ 60%]
+tests_ai_code_only/test_validators.py::TestPasswordStrengthPositive::test_medium_when_long_enough_but_missing_digit_or_alpha[        ] PASSED [ 62%]
+tests_ai_code_only/test_validators.py::TestPasswordStrengthNegative::test_weak_when_shorter_than_8_characters[] PASSED [ 63%]
+tests_ai_code_only/test_validators.py::TestPasswordStrengthNegative::test_weak_when_shorter_than_8_characters[a] PASSED [ 65%]
+tests_ai_code_only/test_validators.py::TestPasswordStrengthNegative::test_weak_when_shorter_than_8_characters[1] PASSED [ 67%]
+tests_ai_code_only/test_validators.py::TestPasswordStrengthNegative::test_weak_when_shorter_than_8_characters[abc] PASSED [ 68%]
+tests_ai_code_only/test_validators.py::TestPasswordStrengthNegative::test_weak_when_shorter_than_8_characters[12345] PASSED [ 70%]
+tests_ai_code_only/test_validators.py::TestPasswordStrengthNegative::test_weak_when_shorter_than_8_characters[abc123] PASSED [ 72%]
+tests_ai_code_only/test_validators.py::TestPasswordStrengthNegative::test_weak_when_shorter_than_8_characters[a1b2c3d] PASSED [ 74%]
+tests_ai_code_only/test_validators.py::TestPasswordStrengthNegative::test_weak_when_shorter_than_8_characters[!@#$%^&] PASSED [ 75%]
+tests_ai_code_only/test_validators.py::TestPasswordStrengthNegative::test_raises_type_error_for_non_string_input[None] PASSED [ 77%]
+tests_ai_code_only/test_validators.py::TestPasswordStrengthNegative::test_raises_type_error_for_non_string_input[12345678] PASSED [ 79%]
+tests_ai_code_only/test_validators.py::TestPasswordStrengthNegative::test_raises_type_error_for_non_string_input[3.14] PASSED [ 81%]
+tests_ai_code_only/test_validators.py::TestPasswordStrengthBoundary::test_length_7_is_weak_even_with_digit_and_alpha PASSED [ 82%]
+tests_ai_code_only/test_validators.py::TestPasswordStrengthBoundary::test_length_8_with_digit_and_alpha_is_strong PASSED [ 84%]
+tests_ai_code_only/test_validators.py::TestPasswordStrengthBoundary::test_length_8_alpha_only_is_medium PASSED [ 86%]
+tests_ai_code_only/test_validators.py::TestPasswordStrengthBoundary::test_length_8_digits_only_is_medium PASSED [ 87%]
+tests_ai_code_only/test_validators.py::TestPasswordStrengthBoundary::test_length_7_alpha_only_is_weak_not_medium PASSED [ 89%]
+tests_ai_code_only/test_validators.py::TestPasswordStrengthBoundary::test_single_digit_and_single_alpha_among_symbols_is_strong PASSED [ 91%]
+tests_ai_code_only/test_validators.py::TestPasswordStrengthBoundary::test_very_long_password_with_only_alpha_is_medium PASSED [ 93%]
+tests_ai_code_only/test_validators.py::TestPasswordStrengthBoundary::test_very_long_password_with_digit_and_alpha_is_strong PASSED [ 94%]
+tests_ai_code_only/test_validators.py::TestPasswordStrengthBoundary::test_cyrillic_letters_count_as_alpha PASSED [ 96%]
+tests_ai_code_only/test_validators.py::TestPasswordStrengthBoundary::test_length_counts_characters_not_bytes PASSED [ 98%]
+tests_ai_code_only/test_validators.py::TestPasswordStrengthBoundary::test_non_ascii_digits_count_as_digits PASSED [100%]
+
+=================================== FAILURES ===================================
+_ TestIsValidEmailNegative.test_raises_type_error_for_non_string_input[bad_input3] _
+
+self = <tests_ai_code_only.test_validators.TestIsValidEmailNegative object at 0x7f749e2f19a0>
+bad_input = ['a@b.com']
+
+    @pytest.mark.parametrize("bad_input", [None, 123, 4.5, ["a@b.com"]])
+    def test_raises_type_error_for_non_string_input(self, bad_input):
+        # Characterization: төрлийн шалгалт байхгүй тул TypeError шиднэ.
+>       with pytest.raises(TypeError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE TypeError
+
+tests_ai_code_only/test_validators.py:61: Failed
+=========================== short test summary info ============================
+FAILED tests_ai_code_only/test_validators.py::TestIsValidEmailNegative::test_raises_type_error_for_non_string_input[bad_input3]
+========================= 1 failed, 57 passed in 0.13s =========================
