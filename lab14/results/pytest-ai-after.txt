@@ -1,0 +1,34 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.5, pytest-9.2.0, pluggy-1.7.0 -- /home/shiirevninj/Otgonbayr bagsh/F.CSA313/lab14/venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/shiirevninj/Otgonbayr bagsh/F.CSA313/lab14
+configfile: pyproject.toml
+collecting ... collected 25 items
+
+tests_ai/test_validators.py::test_is_valid_email[user@example.com-True] PASSED [  4%]
+tests_ai/test_validators.py::test_is_valid_email[a@b.co-True] PASSED     [  8%]
+tests_ai/test_validators.py::test_is_valid_email[user.name@example.org-True] PASSED [ 12%]
+tests_ai/test_validators.py::test_is_valid_email[user@mail.example.com-True] PASSED [ 16%]
+tests_ai/test_validators.py::test_is_valid_email[userexample.com-False] PASSED [ 20%]
+tests_ai/test_validators.py::test_is_valid_email[user@@example.com-False] PASSED [ 24%]
+tests_ai/test_validators.py::test_is_valid_email[user@example-False] PASSED [ 28%]
+tests_ai/test_validators.py::test_is_valid_email[@example.com-False] PASSED [ 32%]
+tests_ai/test_validators.py::test_is_valid_email[user@test.com-False] PASSED [ 36%]
+tests_ai/test_validators.py::test_is_valid_email[user@-False] PASSED     [ 40%]
+tests_ai/test_validators.py::test_is_valid_email[-False] PASSED          [ 44%]
+tests_ai/test_validators.py::test_is_valid_email[a@.com-True] PASSED     [ 48%]
+tests_ai/test_validators.py::test_is_valid_email[A@TEST.COM-False] PASSED [ 52%]
+tests_ai/test_validators.py::test_password_strength[-weak] PASSED        [ 56%]
+tests_ai/test_validators.py::test_password_strength[abc1234-weak] PASSED [ 60%]
+tests_ai/test_validators.py::test_password_strength[1234567-weak] PASSED [ 64%]
+tests_ai/test_validators.py::test_password_strength[abcdefgh-medium] PASSED [ 68%]
+tests_ai/test_validators.py::test_password_strength[12345678-medium] PASSED [ 72%]
+tests_ai/test_validators.py::test_password_strength[!!!!!!!!-medium] PASSED [ 76%]
+tests_ai/test_validators.py::test_password_strength[abcdefg1-strong] PASSED [ 80%]
+tests_ai/test_validators.py::test_password_strength[a1234567-strong] PASSED [ 84%]
+tests_ai/test_validators.py::test_password_strength[abc12345-strong] PASSED [ 88%]
+tests_ai/test_validators.py::test_password_strength[abcdefghijk1-strong] PASSED [ 92%]
+tests_ai/test_validators.py::test_password_strength[abc!@#$%-medium] PASSED [ 96%]
+tests_ai/test_validators.py::test_password_strength[1234!@#$-medium] PASSED [100%]
+
+============================== 25 passed in 0.05s ==============================
